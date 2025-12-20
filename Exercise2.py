@@ -1,4 +1,4 @@
-
+# Find all the subsets of N=1,2,...9
 
 
 # My Algorithmic way
@@ -14,6 +14,7 @@ def create_subset_size(size):
 print(sorted(create_subset_size(2)))
 print(len(create_subset_size(2)))
 """
+
 import itertools
 
 def all_subsets(iterable):
